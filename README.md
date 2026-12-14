@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 Software Developer | ☕ Java & Spring Boot | ⚛️ React | 🤖 Exploring AI/ML | 📚 Always learning |
+💻 Software Developer | ☕ Java & AI Developor | ⚛️ React | 🤖 Exploring AI/ML | 📚 Always learning |
 (CE ’28) 🚀 | Driven by Scalable Architecture and Innovation. ✨| 
 
 
