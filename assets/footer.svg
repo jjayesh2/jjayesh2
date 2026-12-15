@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff2a3d"/><stop offset="1" stop-color="#2f6bff"/></linearGradient></defs>
+  <rect width="900" height="140" rx="16" fill="#0d0d22"/>
+  <path d="M0 105 L40 105 L50 60 L58 120 L68 80 L78 105 L900 105" fill="none" stroke="url(#g)" stroke-width="2.5" stroke-dasharray="900">
+    <animate attributeName="stroke-dashoffset" values="900;0;0;900" dur="6s" repeatCount="indefinite"/>
+  </path>
+  <text x="450" y="55" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="30" fill="url(#g)" letter-spacing="3">YOUR FRIENDLY NEIGHBOURHOOD DEVELOPER</text>
+  <text x="450" y="132" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#7f8bb8">Thanks for swinging by</text>
+  <circle r="4" fill="#fff"><animateMotion dur="6s" repeatCount="indefinite" path="M0 105 L900 105"/></circle>
+</svg>
