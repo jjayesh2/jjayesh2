@@ -17,15 +17,14 @@
 
 ## 🕷️ Origin Story
 
-```java
+java
 public class Jay {
     String role      = "Computer Engineering student (3rd year), SPPU";
     String college   = "KVN Naik SPS' LoGMIEER, Nashik";
-    String target    = "Java Full Stack + AI/ML hybrid SDE roles";
-    // String placement = "Season begins January 2027";
-    String motto     = "Consistency beats talent. Every. Single. Day.";
+    String role    = "Java Full Stack + AI/ML hybrid SDE roles";
+    String j     = "Consistency beats talent. Every. Single. Day.";
 }
-```
+
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -57,18 +56,8 @@ public class Jay {
       Spring Boot fraud detection middleware.<br/>
       <img src="https://img.shields.io/badge/Spring_Boot-ff2a3d?style=flat-square"/> <img src="https://img.shields.io/badge/Java-2f6bff?style=flat-square"/>
     </td>
-    <td width="50%" valign="top">
-      <h3>⛓️ SuRakshaChain</h3>
-      3-layer UPI fraud prevention system.<br/>
-      <img src="https://img.shields.io/badge/Security-ff2a3d?style=flat-square"/> <img src="https://img.shields.io/badge/Java-2f6bff?style=flat-square"/>
-    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ JCache</h3>
-      Core Java LRU cache library.<br/>
-      <img src="https://img.shields.io/badge/Core_Java-ff2a3d?style=flat-square"/> <img src="https://img.shields.io/badge/Data_Structures-2f6bff?style=flat-square"/>
-    </td>
     <td width="50%" valign="top">
       <h3>💼 JobConnect</h3>
       Job portal with email OTP login.<br/>
@@ -95,12 +84,11 @@ public class Jay {
 
 | Event | Project |
 |:--|:--|
-| Smart India Hackathon 2025 | SafeRoute AI |
-| AI4SDG | Astra Codex |
-| MET Bhujbal | Tejomay |
-| PVGCOE | LifeLoop |
+| AI4SDG | Astra Codex | International Level Finalist | Top 60 
+| MET Bhujbal | Tejomay | 4th Rank
+| PVGCOE | LifeLoop | National Level Finalist
 | Kumbh Mela Hackathon 2026 | Smart Pilgrim Assistance & Navigation |
-| Smart India Hackathon 2026 | OCEAN-EMBED |
+
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -134,13 +122,7 @@ Contributing to **Apicurio Registry** through the **LFX Mentorship (Fall 2026)**
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🎯 2027 Mission Objectives
 
-- [x] Build projects with real depth (Java Full Stack + AI/ML)
-- [ ] Reach medium-level DSA by May
-- [ ] Become a Java AI developer by July
-- [ ] Land an SDE internship, then a full-time role
-- [ ] Stay consistent: gym and code, every day
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
