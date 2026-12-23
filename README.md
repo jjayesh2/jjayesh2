@@ -82,15 +82,15 @@ public class Jay {
 
 ## 🏆 Hackathon Battles
 
-| Event | Project |
-|:--|:--|
-| AI4SDG | Astra Codex | International Level Finalist | Top 60 
-| MET Bhujbal | Tejomay | 4th Rank
-| PVGCOE | LifeLoop | National Level Finalist
-| Kumbh Mela Hackathon 2026 | Smart Pilgrim Assistance & Navigation |
-
+| Event | Project | Result |
+|:--|:--|:--|
+| AI4SDG | — | International Level Finalist (Top 60) |
+| MET Bhujbal | — | 4th Rank |
+| PVGCOE | LifeLoop | National Level Finalist |
+| Kumbh Mela Hackathon 2026 | Smart Pilgrim Assistance & Navigation | National Level Finalist |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
+
 
 ## 🌐 Open Source
 
@@ -133,6 +133,7 @@ Contributing to **Apicurio Registry** through the **LFX Mentorship (Fall 2026)**
 <a href="https://github.com/jjayesh2"><img src="https://img.shields.io/badge/GitHub-jjayesh2-0a0a1a?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/jayeshjadhav11"><img src="https://img.shields.io/badge/LinkedIn-Connect-2f6bff?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:jayeshjadhavv11@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-ff2a3d?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.instagram.com/jjayeshjadhav/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 
 <br/><br/>
 
